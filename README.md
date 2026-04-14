@@ -1,68 +1,76 @@
-# PotionBeaconPokeball Plugin
+# Plugin Publico - PotionBeaconPokeball
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Minecraft](https://img.shields.io/badge/Minecraft-1.21.11-green.svg)](https://www.minecraft.net/)
-[![Java](https://img.shields.io/badge/Java-21-blue.svg)](https://www.java.com/)
+[![Projeto Publico](https://img.shields.io/badge/Projeto-Publico-2ea44f)](https://github.com/kralluz/minecraft-plugin)
+[![Minecraft](https://img.shields.io/badge/Minecraft-1.21.11-3aa655)](https://www.minecraft.net/)
+[![Paper](https://img.shields.io/badge/Servidor-Paper-1f6feb)](https://papermc.io/)
+[![Java](https://img.shields.io/badge/Java-21-f39c12)](https://www.java.com/)
+[![Licenca](https://img.shields.io/badge/Licenca-MIT-yellow.svg)](LICENSE)
 
-A custom Minecraft plugin designed for our server, enhancing gameplay with improved potions, beacons, and a new Pokeball-like item for capturing peaceful mobs!
+Plugin customizado para o nosso servidor de Minecraft 1.21.11.
 
-## 🌟 Features
+Este projeto e publico e esta em desenvolvimento ativo por Kralluz e Zirilu.
 
-- **Enhanced Potions**: Extended effects and new potion types for better gameplay.
-- **Improved Beacon**: Boosted beacon mechanics with additional effects and ranges.
-- **Pokebola Item**: A new item that allows capturing peaceful mobs, similar to a Pokeball. (Name subject to change in future updates)
+## O que este plugin traz
 
-## 🚀 Installation
+- Pocoes melhoradas com mecanicas mais interessantes para gameplay.
+- Beacon melhorado ("bicon") com ajustes para deixar o endgame mais divertido.
+- Novo item chamado **Pokebola** (nome temporario), que captura mobs pacificos de forma semelhante a uma pokebola.
 
-1. Ensure you have Minecraft 1.21.11 and Paper server.
-2. Download the latest JAR from the [Releases](https://github.com/yourusername/minecraft-plugin/releases) page.
-3. Place the JAR in your `plugins/` folder.
-4. Restart the server.
+## Objetivo do projeto
 
-### Building from Source
+Criar uma experiencia unica para o nosso servidor, adicionando mecanicas novas sem perder o feeling vanilla do Minecraft.
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/yourusername/minecraft-plugin.git
-   cd minecraft-plugin
-   ```
+## Estado atual
 
-2. Build with Maven:
-   ```bash
-   mvn clean package
-   ```
+- Versao alvo do servidor: **Minecraft 1.21.11**
+- API: **Paper 1.21.x**
+- Linguagem: **Java 21**
 
-3. The JAR will be in `target/`.
+## Como compilar
 
-## 📖 Usage
+### Opcao 1: Maven local
 
-- **Potions**: Brew enhanced potions using the improved recipes.
-- **Beacon**: Place beacons with new effects.
-- **Pokebola**: Craft and use to capture mobs.
+```bash
+mvn clean package
+```
 
-## 🤝 Contributing
+### Opcao 2: Script com Docker (Windows)
 
-We welcome contributions! This is an open-source project, and we're happy to accept pull requests, bug reports, and feature suggestions.
+```bat
+build.bat
+```
 
-1. Fork the repository.
-2. Create a feature branch: `git checkout -b feature/your-feature`
-3. Commit your changes: `git commit -m 'Add some feature'`
-4. Push to the branch: `git push origin feature/your-feature`
-5. Open a Pull Request.
+Ao final da compilacao, o jar sera gerado em `target/`.
 
-## 📄 License
+## Como instalar no servidor
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+1. Compile o projeto.
+2. Copie o arquivo `.jar` para a pasta `plugins/` do servidor Paper.
+3. Reinicie o servidor.
 
-## 👥 Authors
+## Colaboradores sao bem-vindos
 
-- **Kralluz** - Initial work
-- **Zirilu** - Initial work
+Aceitamos contribuicoes da comunidade.
 
-## 📞 Support
+Se quiser colaborar:
 
-If you have any questions or issues, feel free to open an issue on GitHub or contact us on our Discord.
+1. Faca um fork do repositorio.
+2. Crie uma branch: `git checkout -b feature/minha-feature`
+3. Faca commit: `git commit -m "feat: minha feature"`
+4. Envie para seu fork: `git push origin feature/minha-feature`
+5. Abra um Pull Request.
+
+Sugestoes, ideias e issues tambem sao muito bem-vindas.
+
+## Autores
+
+- Kralluz
+- Zirilu
+
+## Licenca
+
+Este projeto esta sob a licenca MIT. Veja o arquivo [LICENSE](LICENSE).
 
 ---
 
-Made with ❤️ for our Minecraft community!
+Feito para a nossa comunidade de Minecraft.

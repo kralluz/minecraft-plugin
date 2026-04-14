@@ -58,6 +58,7 @@ nbdist/
 .vscode/
 
 # Minecraft specific
+mc-server/
 logs/
 world/
 world_nether/
@@ -71,4 +72,3 @@ session.lock
 *.log.gz
 crash-reports/
 plugins/*.jar
-!plugins/ (keep directory but exclude jars)
