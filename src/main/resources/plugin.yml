@@ -1,0 +1,8 @@
+name: PotionBeaconPokeball
+version: ${project.version}
+main: com.myplugin.Main
+api-version: "1.21"
+description: Enhances potions, beacons, and adds a Pokeball-like item for capturing peaceful mobs
+authors:
+  - Kralluz
+  - Zirilu
